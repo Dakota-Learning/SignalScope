@@ -5,7 +5,7 @@ import { Bell, Menu, Search } from "lucide-react";
 
 export default function Header() {
     return (
-        <section className="w-full h-16 border-b border-b-border sticky top-0 z-50">
+        <section className="w-full h-16 bg-background border-b border-b-border sticky top-0 z-50">
             <nav className="flex w-full h-full justify-between items-center">
                 <div className="ml-4">
                     <Link href="/" className="flex items-center text-2xl font-bold tracking-tight text-text-primary">

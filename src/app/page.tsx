@@ -1,6 +1,11 @@
+import WebsiteHealth from "@/components/ui/Dashboard/WebsiteHealth";
+import HealthTrend from "@/components/ui/Dashboard/HealthTrend";
 import StatCard from "@/components/ui/StatCard";
 import DashboardLayout from "@/components/layout/DashboardLayout";
+import RecentScans from "@/components/ui/Dashboard/RecentScans";
 import { Box, TriangleAlert, Heart, RefreshCw } from "lucide-react";
+
+
 
 
 
@@ -42,6 +47,8 @@ export default function Home() {
 
 
 
+
+
   return (
     <DashboardLayout>
     <section className="min-h-screen bg-background p-4 sm:p-6 lg:p-8">
@@ -55,6 +62,16 @@ export default function Home() {
             key={metric.id}
             />
           ))}
+        </div>
+        <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-1 md:grid-cols-2">
+          <WebsiteHealth />
+          <HealthTrend />
+        </div>
+        <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-8">
+          <div className="hidden xl:block lg:col-span-5">
+              <RecentScans />
+          </div>
+          
         </div>
      </section>
     </DashboardLayout>
