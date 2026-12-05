@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 const inter = Inter({
   subsets: ['latin'],
   display: 'swap',
-  variable: '--font-inter', // This matches the variable name in your CSS theme block
+  variable: '--font-inter', 
 });
 
 export default function RootLayout({
